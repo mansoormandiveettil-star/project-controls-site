@@ -33,9 +33,9 @@ export default defineAstroPaperConfig({
     { name: "mail",     url: "mailto:YOUR-EMAIL@gmail.com" },
   ],
   shareLinks: [
-    { name: "linkedin", url: "https://www.linkedin.com/in/mansoor-m-437524115/" },
-    { name: "whatsapp", url: "https://wa.me" },
-    { name: "x",        url: "https://x.com" },
+    { name: "linkedin", url: "https://linkedin.com" },
+    { name: "whatsapp", url: "https://wa.me/?text=" },
+    { name: "x",        url: "https://x.com/intent/post?url=" },
     { name: "mail",     url: "mailto:?subject=See%20this%20post&body=" },
   ],
 });
