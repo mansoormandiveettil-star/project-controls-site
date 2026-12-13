@@ -6,21 +6,19 @@ content:
   - name: posts
     label: Blog Posts
     type: collection
-    path: src/content/blog
+    path: src/content/posts
+    subfolders: true
     fields:
       - name: title
         label: Title
         type: string
         required: true
-      - name: pubDatetime
+      - name: pubDate
         label: Publish Date
         type: date
-        options:
-          time: true
       - name: description
         label: Description / Summary
         type: text
-        required: true
       - name: tags
         label: Tags
         type: string
@@ -30,4 +28,16 @@ content:
         type: boolean
       - name: body
         label: Article Content
+        type: rich-text
+
+  - name: pages
+    label: Pages (About, etc.)
+    type: collection
+    path: src/content/pages
+    fields:
+      - name: title
+        label: Page Title
+        type: string
+      - name: body
+        label: Page Content
         type: rich-text
