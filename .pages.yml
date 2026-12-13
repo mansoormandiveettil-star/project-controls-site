@@ -1,0 +1,33 @@
+media:
+  input: public/images
+  output: /images
+
+content:
+  - name: posts
+    label: Blog Posts
+    type: collection
+    path: src/data/blog
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: pubDatetime
+        label: Publish Date
+        type: date
+        options:
+          time: true
+      - name: description
+        label: Description / Summary
+        type: text
+        required: true
+      - name: tags
+        label: Tags
+        type: string
+        list: true
+      - name: draft
+        label: Save as Draft
+        type: boolean
+      - name: body
+        label: Article Content
+        type: rich-text
