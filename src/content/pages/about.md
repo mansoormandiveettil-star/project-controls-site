@@ -9,4 +9,4 @@ title: About
 
 Practical insights, technical knowledge and real-world perspectives on project planning, scheduling, cost control, risk management and performance management.
 
-Hakuna matata 🙏🏼
+Hakuna matata.
