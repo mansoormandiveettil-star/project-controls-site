@@ -6,7 +6,7 @@ export default defineAstroPaperConfig({
     title: "Project Controls Simplified",
     description: "Practical guides, templates, and insights on Project Controls, Primavera P6, Cost Control, and Earned Value Management.",
     author: "Mansoor Mandiveettil",
-    profile: "https://linkedin.com",
+    profile: "https://www.linkedin.com/in/mansoor-m-437524115/",
     ogImage: "default-og.jpg",
     lang: "en",
     timezone: "Asia/Dubai",
@@ -28,11 +28,11 @@ export default defineAstroPaperConfig({
     toc: true,
   },
   socials: [
-    { name: "linkedin", url: "www.linkedin.com/in/mansoor-m-437524115" },
+    { name: "linkedin", url: "https://www.linkedin.com/in/mansoor-m-437524115/" },
     { name: "mail",     url: "mailto:YOUR-EMAIL@gmail.com" },
   ],
   shareLinks: [
-    { name: "linkedin", url: "www.linkedin.com/in/mansoor-m-437524115" },
+    { name: "linkedin", url: "https://linkedin.com" },
     { name: "whatsapp", url: "https://wa.me" },
     { name: "facebook", url: "https://facebook.com" },
     { name: "x",        url: "https://x.com" },
