@@ -1,12 +1,12 @@
 ---
 title: What really is a Project?
 pubDatetime: 2026-12-14T11:38
-description: What truly distinguishes a Project from routine work?
+description: What truly distinguishes a Project from routine work
 tags:
   - project-controls
 draft: false
 ---
-According to the Project Management Institute (PMI), a project is *“a temporary endeavour undertaken to create a unique product, service, or result.”* In simple terms, it is an undertaking with a defined beginning and an end, conceived to deliver something distinctive. Building a bridge across a river, developing an ERP system from scratch, constructing a 10-kilometre railway line, establishing an airport in the countryside, or laying a cross-country pipeline — all are projects. Their scale and complexity may differ, but they share one defining characteristic: a unique outcome to be delivered within a finite period.
+According to the Project Management Institute (PMI), a project is *“a temporary endeavour undertaken to create a unique product, service, or result.”* In simple terms, it is an undertaking with a defined beginning and an end, conceived to deliver something distinctive. Building a bridge across a river, developing an ERP system from scratch, constructing a 100-kilometre railway line, establishing an airport in the countryside, or laying a cross-country pipeline — all are projects. Their scale and complexity may differ, but they share one defining characteristic: a unique outcome to be delivered within a finite period.
 
 Equally important is understanding what does not constitute a project. Repairing a broken-down car, fixing a leaking tap, or carrying out routine plumbing repairs at home would ordinarily fall under maintenance or operational activities. These are undertaken to restore or sustain existing functionality rather than create something unique. After all, a task does not become a project merely because it consumes time, money, or resources; **it is the nature of the undertaking, not its magnitude, that defines it as a project.**
 
