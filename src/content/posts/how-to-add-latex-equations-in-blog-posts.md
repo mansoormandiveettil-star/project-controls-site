@@ -1,145 +1,111 @@
 ---
-author: Alberto Perdomo
-pubDatetime: 2024-09-08T20:58:52.737Z
-modDatetime: 2026-11-15T10:00:00.000Z
-title: How to add LaTeX Equations in Astro blog posts
+title: What really is a Project?
+pubDate: 2026-12-14
+description: What truly distinguishes a Project from routine work?
 tags:
   - docs
-description: Learn how to add LaTeX equations in Astro blog posts using Markdown, KaTeX, and remark/rehype plugins.
+draft: false
 ---
+According to the Project Management Institute (PMI), a project is *“a temporary endeavour undertaken to create a unique product, service, or result.”* In simple terms, it is an undertaking with a defined beginning and an end, conceived to deliver something distinctive. Building a bridge across a river, developing an ERP system from scratch, constructing a 10-kilometre railway line, establishing an airport in the countryside, or laying a cross-country pipeline — all are projects. Their scale and complexity may differ, but they share one defining characteristic: a unique outcome to be delivered within a finite period.
 
-This document demonstrates how to use LaTeX equations in your Markdown files for AstroPaper. LaTeX is a powerful typesetting system often used for mathematical and scientific documents.
+Equally important is understanding what does not constitute a project. Repairing a broken-down car, fixing a leaking tap, or carrying out routine plumbing repairs at home would ordinarily fall under maintenance or operational activities. These are undertaken to restore or sustain existing functionality rather than create something unique. After all, a task does not become a project merely because it consumes time, money, or resources; **it is the nature of the undertaking, not its magnitude, that defines it as a project.**
 
-<figure>
-  <img
-    src="https://images.pexels.com/photos/22690748/pexels-photo-22690748/free-photo-of-close-up-of-complicated-equations-written-on-a-blackboard.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
-    alt="Free Close-up of complex equations on a chalkboard, showcasing chemistry and math symbols. Stock Photo"
-  />
-  <figcaption class="text-center">
-    Photo by <a href="https://www.pexels.com/photo/close-up-of-complicated-equations-written-on-a-blackboard-22690748/">Vitaly Gariev</a>
-  </figcaption>
-</figure>
+![Project vs. Routine Work Infographic.png](/images/Project%20vs.%20Routine%20Work%20Infographic.png)
 
-## Instructions
+A Diverse Range of Examples That Qualify as Projects:
 
-In this section, you will find instructions on how to add support for LaTeX in your Markdown files for AstroPaper.
+**1.       Engineering, Construction &amp; Infrastructure**
 
-1. Install the necessary remark and rehype plugins by running:
+- Constructing a skyscraper
+- Building a hydroelectric power plant
+- Developing an offshore oil and gas platform
+- Constructing a metro rail network
+- Installing a desalination plant
+- Building a national highway
+- Developing a solar power farm
+- Constructing a sports stadium
 
-   ```bash
-   pnpm add rehype-katex remark-math katex@^0.16
-   ```
+**2.       Technology &amp; Digital Transformation**
 
-   `rehype-katex` renders equations with KaTeX 0.16, so `katex` is pinned to the same version. This keeps the KaTeX CSS in step 3 in sync with the HTML it styles.
+- Developing a banking application from scratch
+- Implementing an ERP system across an organization
+- Migrating an organization’s infrastructure to cloud computing
+- Building an artificial intelligence platform
+- Developing a national digital identity system
+- Establishing a cybersecurity infrastructure
+- Launching an e-commerce platform
+- Developing an autonomous vehicle system
 
-2. Add the plugins to the `unified()` Markdown processor in the Astro config:
+**3.       Business, Finance &amp; Corporate**
 
-   ```ts file=astro.config.ts
-   // ...
-   import remarkMath from "remark-math"; // [!code ++]
-   import rehypeKatex from "rehype-katex"; // [!code ++]
+- Establishing a new manufacturing facility
+- Launching a new business
+- Acquiring and integrating another company
+- Introducing a new product into the market
+- Restructuring an organization
+- Setting up a new corporate headquarters
+- Implementing a company-wide digital transformation
+- Establishing a new banking branch network
 
-   export default defineConfig({
-     // ...
-     markdown: {
-       processor: unified({
-         remarkPlugins: [remarkMath], // [!code ++]
-         rehypePlugins: [
-           // ...
-           rehypeKatex, // [!code ++]
-         ],
-       }),
-       // ...
-     },
-     // ...
-   });
-   ```
+**4.       Healthcare &amp; Life Sciences**
 
-3. Import the KaTeX CSS in your custom head file, which renders on every page:
+- Establishing a multispecialty hospital
+- Developing a new vaccine
+- Conducting clinical trials for a new medicine
+- Building a pharmaceutical manufacturing facility
+- Implementing an electronic health records system
+- Developing a new medical diagnostic device
+- Establishing a nationwide vaccination programmeprogramme
 
-   ```astro file=src/custom/Head.astro
-   ---
-   // ...
-   import "katex/dist/katex.min.css"; // [!code ++]
-   // ...
-   ---
-   ```
+**5.       Government &amp; Public Development**
 
-   The CSS and its fonts are bundled with your site at build time, so there's no CDN link to keep up to date.
+- Developing a new capital city
+- Establishing a public university
+- Implementing a national digital governance platform
+- Developing a public transportation network
+- Building affordable housing communities
+- Establishing a nationwide drinking water supply network
+- Conducting a national population census
 
-4. As the last step, give block equations the theme's text color, in the same file. Without it, they keep the Tailwind Typography default color, which is hard to read in dark mode.
+**6.       Science, Research &amp; Exploration**
 
-   ```astro file=src/custom/Head.astro
-   ---
-   // ...
-   import "katex/dist/katex.min.css";
-   // ...
-   ---
+- Launching a satellite into orbit
+- Sending a spacecraft to Mars
+- Developing a next-generation battery
+- Conducting a large-scale climate research programme
+- Building a deep-sea research facility
+- Developing a quantum computing prototype
+- Establishing a space exploration mission
 
-   <!-- [!code ++:5] -->
-   <style is:global>
-     .app-prose .katex-display {
-       color: var(--foreground);
-     }
-   </style>
-   ```
+**7.       Media, Events &amp; Creative Industries**
 
-   This is plain CSS on purpose: Tailwind's `@apply` doesn't work inside a component's `<style>` without extra setup.
+- Producing a feature film
+- Organizing an international sporting event
+- Launching a television channel
+- Developing a documentary series
+- Organizing a global technology conference
+- Designing and launching a new brand identity
+- Creating a large-scale exhibition
 
-And _voilà_, this setup allows you to write LaTeX equations in your Markdown files, which will be rendered properly when the site is built.
+**8.       Personal &amp; Everyday Life** 
 
----
+- Building your own house
+- Writing and publishing a book
+- Organizing a wedding
+- Planning and executing an international relocation
+- Developing a personal website from scratch
+- Pursuing a structured educational qualification
+- Restoring a heritage property
+- Establishing a charitable foundation
 
-## Inline Equations
+![Offshore rig platform.jpg](/images/01.jpg)
 
-Inline equations are written between single dollar signs `$...$`. Here are some examples:
+![Space exploration.jpg](/images/05.jpg)
 
-1. The famous mass-energy equivalence formula: `$E = mc^2$`
-2. The quadratic formula: `$x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$`
-3. Euler's identity: `$e^{i\pi} + 1 = 0$`
+![Hydroelectric dam construction.jpg](/images/03.jpg)
 
----
+![Metro rain station.jpg](/images/04.jpg)
 
-## Block Equations
+*Footnote: Projects are not the exclusive domain of engineers, construction professionals or large corporations. They exist wherever an idea must be transformed into a defined outcome through a temporary, coordinated effort. From putting a man on the moon to developing a mobile application, from building a cross-country pipeline to publishing a book, the underlying principles of project management remain remarkably universal.*
 
-For more complex equations or when you want the equation to be displayed on its own line, put the equation between double dollar signs `$$`, each on its own line (written on a single line, `$$...$$` renders inline):
-
-The Gaussian integral:
-
-```bash
-$$
-\int_{-\infty}^{\infty} e^{-x^2} dx = \sqrt{\pi}
-$$
-```
-
-The definition of the Riemann zeta function:
-
-```bash
-$$
-\zeta(s) = \sum_{n=1}^{\infty} \frac{1}{n^s}
-$$
-```
-
-Maxwell's equations in differential form:
-
-```bash
-$$
-\begin{aligned}
-\nabla \cdot \mathbf{E} &= \frac{\rho}{\varepsilon_0} \\
-\nabla \cdot \mathbf{B} &= 0 \\
-\nabla \times \mathbf{E} &= -\frac{\partial \mathbf{B}}{\partial t} \\
-\nabla \times \mathbf{B} &= \mu_0\left(\mathbf{J} + \varepsilon_0 \frac{\partial \mathbf{E}}{\partial t}\right)
-\end{aligned}
-$$
-```
-
----
-
-## Using Mathematical Symbols
-
-LaTeX provides a wide range of mathematical symbols:
-
-- Greek letters: `$\alpha$`, `$\beta$`, `$\gamma$`, `$\delta$`, `$\epsilon$`, `$\pi$`
-- Operators: `$\sum$`, `$\prod$`, `$\int$`, `$\partial$`, `$\nabla$`
-- Relations: `$\leq$`, `$\geq$`, `$\approx$`, `$\sim$`, `$\propto$`
-- Logical symbols: `$\forall$`, `$\exists$`, `$\neg$`, `$\wedge$`, `$\vee$`
+[https://www.pmi.org/](https://www.pmi.org/)
