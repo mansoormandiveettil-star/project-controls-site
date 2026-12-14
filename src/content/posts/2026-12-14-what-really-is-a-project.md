@@ -1,7 +1,9 @@
 ---
 title: What really is a Project?
-pubDate: 2026-12-14
+pubDatetime: 2026-12-14T11:38
 description: What truly distinguishes a Project from routine work?
+tags:
+  - project-controls
 draft: false
 ---
 According to the Project Management Institute (PMI), a project is *“a temporary endeavour undertaken to create a unique product, service, or result.”* In simple terms, it is an undertaking with a defined beginning and an end, conceived to deliver something distinctive. Building a bridge across a river, developing an ERP system from scratch, constructing a 10-kilometre railway line, establishing an airport in the countryside, or laying a cross-country pipeline — all are projects. Their scale and complexity may differ, but they share one defining characteristic: a unique outcome to be delivered within a finite period.
