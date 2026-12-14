@@ -13,16 +13,21 @@ content:
         label: Title
         type: string
         required: true
-      - name: pubDate
+      - name: pubDatetime
         label: Publish Date
         type: date
+        required: true
+        options:
+          time: true
       - name: description
         label: Description / Summary
         type: text
+        required: true
       - name: tags
         label: Tags
         type: string
         list: true
+        default: ["project-controls"]
       - name: draft
         label: Save as Draft
         type: boolean
