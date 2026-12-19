@@ -59,6 +59,8 @@ Planning and control are distinct but interdependent. Planning establishes the b
 
 Together, they form a continuous cycle of planning, execution, monitoring and corrective action, reflecting the Plan–Do–Check–Act (PDCA) principles.
 
+![Image 18.png](/images/Image%2018.png)
+
 *Planning provides the direction; control keeps the project on course.*
 
 # **How Do They Differ?**
