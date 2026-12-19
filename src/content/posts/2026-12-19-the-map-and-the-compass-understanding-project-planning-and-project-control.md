@@ -140,12 +140,8 @@ The distinction is clear: planning established what was expected; control reveal
 
 Projects seldom unfold exactly as imagined. Unforeseen constraints emerge, assumptions are challenged, resources become stretched and circumstances evolve. A plan, however comprehensive, cannot eliminate uncertainty. Nor can reporting alone prevent a project from drifting away from its objectives.
 
-What matters is the ability to anticipate, recognize and respond to that drift.
+What matters is the ability to anticipate, recognize and respond to that drift. Project Planning gives a project its direction; Project Control gives it the discipline to stay the course.
 
-Project Planning gives a project its direction; Project Control gives it the discipline to stay the course.
-
-*A project with a plan but no control resembles a ship equipped with an excellent nautical chart but without anyone navigating its passage. Conversely, control without planning is like having a navigator with no defined destination.*
-
-The map and the compass serve different purposes, yet both are essential to reaching the destination.
+*A project with a plan but no control resembles a ship equipped with an excellent nautical chart but without anyone navigating its passage. Conversely, control without planning is like having a navigator with no defined destination.* The map and the compass serve different purposes, yet both are essential to reaching the destination.
 
 *Ultimately, successful project delivery is not simply about having a good plan or maintaining effective control. It is about bringing the two together — transforming an intended destination into a measurable, manageable and achievable reality.*
