@@ -52,13 +52,15 @@ A project is made up of numerous activities, interconnected through logical rela
 
 A project has a defined completion date, and its activities are tied together by a network of logic. Together, these create some flexibility within the schedule: certain activities can be delayed, within limits, without affecting the project completion date. This window of flexibility is known as **Float** (or slack).
 
+![image.png](/images/image-11.png)
+
 There are two key types of float to understand:
 
 ·       **Free Float:** the time an activity can be delayed without delaying the early start of any immediate successor.
 
 ·       **Total Float:** the time an activity can be delayed without delaying the project completion date (or breaching a schedule constraint).
 
-In the animation, activity E has no free float, because moving it pushes F at once. It still has 2 days of total float, because the finish date holds. That float is **shared** by E and F: if E uses it, F loses it.
+In the above diagrem, activity E has no free float, because moving it pushes F at once. It still has 2 days of total float, because the finish date holds. That float is **shared** by E and F: if E uses it, F loses it.
 
 Total float is simply the difference between an activity’s late and early dates:
 
