@@ -36,9 +36,7 @@ Before telling Early and Late S-curves apart, we need a little context.
 
 A project is made up of numerous activities, interconnected through logical relationships and dependencies. These determine the order in which work can be carried out. Activity A may need to finish before Activity B can begin. In real life, a foundation must be completed before the equipment can be erected on it.
 
-![image.png](/images/image.png)
-
-![image.png](/images/image-2.png)
+![image.png](/images/image-10.png)
 
 ·       **Finish-to-Start (FS):** the successor starts after the predecessor finishes. This is the most common link.
 
