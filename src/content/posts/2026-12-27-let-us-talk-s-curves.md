@@ -100,6 +100,6 @@ The project is behind its early plan but still inside the envelope. Is that comf
 
 ·       **Actual below the late curve:** a clear warning. Even the latest planned timing is not being met
 
-# The Last Word
+## **The Bottom Line**
 
 An S-curve will not tell you everything. It will, however, tell you quickly whether to start asking questions, and in project controls that is half the battle. So the next time one lands on your desk, don’t just admire the shape. Ask what it is trying to say.
